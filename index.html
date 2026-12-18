@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Makes sure text and symbols display properly -->
+  <meta charset="UTF-8" />
+
+  <!-- Tells phones how to scale the game, prevents zooming, and supports notches (viewport) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+
+  <!-- Allows the game to feel like a real app when added to a phone's home screen -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#87CEEB" />
+
+  <title>Sky Hopper</title>
+
+  <!-- Links our app settings (we'll create this file in a moment) -->
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- Links our styling rules (we'll create this file next!) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- The canvas is the blank drawing board where our game will appear -->
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- Score display pinned near the top -->
+  <div id="scoreDisplay" class="hud hidden">0</div>
+
+  <!-- Start Screen overlay -->
+  <div id="startScreen" class="overlay">
+    <h1>Sky Hopper</h1>
+    <p>Tap anywhere to jump!</p>
+    <button id="startBtn" class="big-btn">Play</button>
+  </div>
+
+  <!-- Game Over overlay -->
+  <div id="gameOverScreen" class="overlay hidden">
+    <h2>Game Over</h2>
+    <p>Score: <span id="finalScore">0</span></p>
+    <p>Best: <span id="highScore">0</span></p>
+    <button id="restartBtn" class="big-btn">Tap to Retry</button>
+  </div>
+
+  <!-- Links the JavaScript brain that runs the game -->
+  <script src="game.js"></script>
+</body>
+</html>
