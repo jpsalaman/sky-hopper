@@ -1,0 +1,10 @@
+{
+  "name": "Sky Hopper",
+  "short_name": "Sky Hopper",
+  "description": "A one-thumb 2D endless side-scrolling mobile game.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#87ceeb",
+  "theme_color": "#87ceeb"
+}
